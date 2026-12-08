@@ -1,0 +1,67 @@
+{
+  "name": "@sinhsac/dynamic-api-sdk",
+  "version": "1.0.0",
+  "description": "Official zero-dependency TypeScript/JavaScript SDK for Dynamic API Platform — REST CRUD, Public Analytics, Headless CMS, Hosted Forms, Webhooks & Multi-Project Workspaces.",
+  "keywords": [
+    "dynamic-api",
+    "sdk",
+    "typescript",
+    "javascript",
+    "rest-api",
+    "mongodb",
+    "headless-cms",
+    "analytics",
+    "sendbeacon",
+    "jwt",
+    "webhooks",
+    "hosted-forms",
+    "api-client"
+  ],
+  "homepage": "https://hotrogiaiphapso.info",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sinhsac/dynamic-api-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sinhsac/dynamic-api-sdk/issues"
+  },
+  "license": "MIT",
+  "author": "sinhsac",
+  "sideEffects": false,
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "browser": "./dist/dynamic-api.global.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.vi.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
