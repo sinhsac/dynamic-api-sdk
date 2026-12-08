@@ -65,12 +65,15 @@ jobs:
           npm publish || echo "Package version already published to GitHub Packages; continuing release."
 
       - name: Publish package to public npm (optional, when NPM_TOKEN is set)
-        if: ${{ secrets.NPM_TOKEN != '' }}
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
-          npm config set registry https://registry.npmjs.org/
-          npm publish --access public
+          if [ -n "$NODE_AUTH_TOKEN" ]; then
+            npm config set registry https://registry.npmjs.org/
+            npm publish --access public
+          else
+            echo "NPM_TOKEN not configured; skipping public npmjs publish."
+          fi
 
       - name: Create or update GitHub Release with package assets
         env:
