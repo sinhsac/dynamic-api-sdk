@@ -201,8 +201,12 @@ npm run build
 
 ---
 
-## 🔗 Related Links
+## 🔗 Official SDK Family & Related Links
 
+- **TypeScript / JavaScript:** [sinhsac/dynamic-api-sdk](https://github.com/sinhsac/dynamic-api-sdk) *(this repo)*
+- **PHP 8.1+:** [sinhsac/dynamic-api-php](https://github.com/sinhsac/dynamic-api-php)
+- **Python 3.9+:** [sinhsac/dynamic-api-python](https://github.com/sinhsac/dynamic-api-python)
+- **Java 11+:** [sinhsac/dynamic-api-java](https://github.com/sinhsac/dynamic-api-java)
 - **Backend Platform Repo:** [sinhsac/php-mongo-jwt-api](https://github.com/sinhsac/php-mongo-jwt-api)
 - **Live Cloud & Interactive OpenAPI Docs:** [https://hotrogiaiphapso.info/docs](https://hotrogiaiphapso.info/docs)
 - **License:** [MIT](./LICENSE)

@@ -200,8 +200,12 @@ npm run build
 
 ---
 
-## 🔗 Liên kết liên quan
+## 🔗 Hệ sinh thái SDK chính thức & Liên kết
 
+- **TypeScript / JavaScript:** [sinhsac/dynamic-api-sdk](https://github.com/sinhsac/dynamic-api-sdk) *(repo hiện tại)*
+- **PHP 8.1+:** [sinhsac/dynamic-api-php](https://github.com/sinhsac/dynamic-api-php)
+- **Python 3.9+:** [sinhsac/dynamic-api-python](https://github.com/sinhsac/dynamic-api-python)
+- **Java 11+:** [sinhsac/dynamic-api-java](https://github.com/sinhsac/dynamic-api-java)
 - **Mã nguồn nền tảng Backend:** [sinhsac/php-mongo-jwt-api](https://github.com/sinhsac/php-mongo-jwt-api)
 - **Tài liệu OpenAPI tương tác:** [https://hotrogiaiphapso.info/docs](https://hotrogiaiphapso.info/docs)
 - **Giấy phép:** [MIT](./LICENSE)
